@@ -1,0 +1,22 @@
+type Query {
+  _empty: String
+}
+
+type Mutation {
+  _empty: String
+}
+
+type PageInfo {
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+  startCursor: String
+  endCursor: String
+}
+
+type ErrorPayload {
+  message: String!
+  code: String!
+}
+
+directive @isEmail on FIELD_DEFINITION | INPUT_FIELD_DEFINITION
+directive @auth on OBJECT | FIELD_DEFINITION
