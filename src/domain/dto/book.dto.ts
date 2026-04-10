@@ -11,10 +11,6 @@ export interface BookWithCategoriesOutput extends BookOutput {
     categoryId: string;
 }
 
-export interface BookWithAuthorOutput extends BookOutput {
-    authorId: string;
-}
-
 export interface BookInput {
     id: string;
 }

@@ -1,6 +1,6 @@
 import DataLoader from "dataloader";
-import type GetBooksByCategoriesUseCase from "../../../application/usecases/books/get-books-by-categories.usecase";
-import type {Book} from "../../../domain/entities/book.entity";
+import type GetBooksByCategoriesUseCase from "../../../../application/usecases/books/get-books-by-categories.usecase";
+import type {Book} from "../../../../domain/entities/book.entity";
 
 export const bookLoader = (getBookUseCase: GetBooksByCategoriesUseCase) => {
     return new DataLoader(async (ids: readonly string[]) => {

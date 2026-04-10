@@ -1,8 +1,10 @@
 import type {UserRepository} from "../../../../../domain/repositories/user.repository";
-import type {User} from "../../../../../domain/entities/user.entity";
+import type {User, UserBooks, UserWithPassword} from "../../../../../domain/entities/user.entity";
 import type {PrismaClient} from "@prisma/client";
+import {PostgresUserMapper} from "./postgres.user.mapper";
+import type {CreateUser} from "../../../../../domain/dto/users.dto";
 
-export class UserRepositoryImpl implements  UserRepository{
+export default class PostgresUserRepositoryImpl implements  UserRepository{
     private readonly prisma: PrismaClient;
     constructor({prisma}: {prisma: PrismaClient}) {
         this.prisma = prisma;
@@ -28,15 +30,59 @@ export class UserRepositoryImpl implements  UserRepository{
 
     }
 
-    async getUsersByBooks(ids: readonly string[]): Promise<User[]> {
-        return this.prisma.user.findMany({
+    async getUsersByBooks(ids: readonly string[]): Promise<UserBooks[]> {
+        const users =  await this.prisma.user.findMany({
             include: {
-                books: true
+                books: {
+                    where: {
+                        id: {
+                            in: [...ids]
+                        }
+                    }
+                }
             },
             where: {
                 books: {
-                    some
+                    some: {
+                        id: {
+                            in: [
+                                ...ids,
+                            ]
+                        }
+                    }
                 }
+            }
+        })
+
+        return  users.flatMap(user => {
+            return PostgresUserMapper.toDomainFlatMapUserWithBookId(user);
+        })
+    }
+
+    async createUser(user: CreateUser): Promise<User> {
+         return this.prisma.user.create({
+            data: {
+                name: user.name,
+                email: user.email,
+                password: user.password
+            },
+            select: {
+                id: true,
+                name: true,
+                email: true,
+            }
+        });
+
+    }
+
+    async findOneByEmail(email: string): Promise<UserWithPassword | null> {
+        return this.prisma.user.findFirst({
+            where: {
+                email: email
+            },
+            select: {
+               id: true, name: true,
+               email: true, password: true
             }
         })
     }

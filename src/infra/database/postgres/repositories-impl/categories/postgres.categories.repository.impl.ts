@@ -1,6 +1,7 @@
-import type {CategoriesRepository} from "../../../../domain/repositories/categories.repository";
+import type {CategoriesRepository} from "../../../../../domain/repositories/categories.repository";
 import type {PrismaClient} from "@prisma/client";
-import type {Categories, CategoriesWithBooks} from "../../../../domain/entities/categories";
+import type {Categories, CategoriesBook} from "../../../../../domain/entities/categories";
+import {PostgresCategoriesMapper} from "./postgres.categories.mapper";
 
 export default class PostgresCategoriesRepositoryImpl implements  CategoriesRepository{
     private readonly prisma: PrismaClient;
@@ -20,8 +21,8 @@ export default class PostgresCategoriesRepositoryImpl implements  CategoriesRepo
         });
     }
 
-    async getCategoriesBooks(ids: readonly string[]): Promise<Categories[]> {
-        return this.prisma.bookCategories.findMany({
+    async getCategoriesByBooks(ids: readonly string[]): Promise<CategoriesBook[]> {
+        const result =  await  this.prisma.bookCategories.findMany({
             where: {
                 bookId: {
                     in: [
@@ -32,6 +33,9 @@ export default class PostgresCategoriesRepositoryImpl implements  CategoriesRepo
             include: {
                 categories: true
             }
+        })
+        return result.map((category) => {
+            return PostgresCategoriesMapper.toCategoryBookDomain(category)
         })
     }
 }

@@ -1,0 +1,15 @@
+type Book {
+    id: String!
+    title: String!
+    body: String!
+    coverUrl: String!
+    authorId: String!
+    totalPage: Int!
+    categories: [Categories]!
+    author: User!
+}
+
+type Query {
+    books: [Book]!
+    book(id: String!): Book
+}

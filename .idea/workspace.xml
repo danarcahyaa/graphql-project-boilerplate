@@ -1,4 +1,222 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2f6cf0e8-1678-4be5-8b38-5af5a190f39b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/prisma/schema.prisma" beforeDir="false" afterPath="$PROJECT_DIR$/prisma/schema.prisma" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/prisma/seed.ts" beforeDir="false" afterPath="$PROJECT_DIR$/prisma/seed.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/auth/login.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/auth/login.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/books/get-all-book.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/books/get-all-book.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/books/get-books-by-author.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/books/get-books-by-author.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/books/get-books-by-categories.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/books/get-books-by-categories.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/books/get-detail-book.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/books/get-detail-book.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/categories/get-all-categories.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/categories/get-all-categories.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/categories/get-categories-books.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/categories/get-categories-books.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/categories/get-detail-category.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/categories/get-detail-category.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/users/create-user.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/users/create-user.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/users/get-author-by-books.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/users/get-author-by-books.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/application/usecases/users/get-detail-user.usecase.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/application/usecases/users/get-detail-user.usecase.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/dto/book.dto.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/dto/book.dto.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/dto/categories.dto.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/dto/categories.dto.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/dto/users.dto.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/dto/users.dto.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/entities/book-categories.entity.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/entities/book-categories.entity.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/entities/book.entity.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/entities/book.entity.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/entities/categories.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/entities/categories.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/entities/user.entity.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/entities/user.entity.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/errors/domain.errors.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/errors/domain.errors.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/repositories/book.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/repositories/book.repository.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/repositories/categories.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/repositories/categories.repository.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/domain/repositories/user.repository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/domain/repositories/user.repository.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/inMemory/books-categories.data.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/inMemory/books-categories.data.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/inMemory/books.data.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/inMemory/books.data.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/inMemory/categories.data.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/inMemory/categories.data.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/inMemory/repositories-impl/inMemory.book.repository.impl.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/inMemory/repositories-impl/inMemory.book.repository.impl.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/inMemory/repositories-impl/inMemory.categories.repository.impl.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/inMemory/repositories-impl/inMemory.categories.repository.impl.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/postgres/prisma.client.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/postgres/prisma.client.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/books/postgres.book.mapper.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/books/postgres.book.mapper.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/books/postgres.book.repository.impl.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/books/postgres.book.repository.impl.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/categories/postgres.categories.mapper.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/categories/postgres.categories.mapper.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/categories/postgres.categories.repository.impl.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/categories/postgres.categories.repository.impl.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/users/postgres.user.mapper.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/users/postgres.user.mapper.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/users/postgres.user.repository.impl.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/database/postgres/repositories-impl/users/postgres.user.repository.impl.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/injector/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/injector/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/injector/types.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/injector/types.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/infra/loggers/winston.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/infra/loggers/winston.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/books/book.graphql" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/books/book.graphql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/books/book.resolver.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/books/book.resolver.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/books/loaders/book-author.loader.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/books/loaders/book-author.loader.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/books/loaders/book.loader.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/books/loaders/book.loader.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/categories/categories.graphql" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/categories/categories.graphql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/categories/categories.loader.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/categories/categories.loader.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/categories/categories.resolver.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/categories/categories.resolver.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/context.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/context.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/context.types.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/context.types.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/loaders.factory.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/loaders.factory.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/plugins.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/plugins.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/shared/directives/is-email-transformer.directive.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/shared/directives/is-email-transformer.directive.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/users/loaders/user-books.loader.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/users/loaders/user-books.loader.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/users/user.graphql" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/users/user.graphql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/graphql/users/user.resolver.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/graphql/users/user.resolver.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/rest/auth/login.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/rest/auth/login.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/rest/auth/logout.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/rest/auth/logout.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/rest/auth/refresh-token.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/rest/auth/refresh-token.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/presentation/rest/auth/register.controller.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/presentation/rest/auth/register.controller.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/server.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/server.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="GraphQL File" />
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="FormatOnSaveOptions">
+    <option name="myRunOnSave" value="false" />
+    <option name="myAllFileTypesSelected" value="true" />
+    <option name="mySelectedFileTypes">
+      <set />
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;danarcahyaa&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/danarcahyaa/graphql-project-boilerplate.git&quot;,
+    &quot;accountId&quot;: &quot;8e36a870-2a21-4f74-b8b0-4b7cdf98678e&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/node_modules/@types/jsonwebtoken/index.d.ts" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3BLmCLcOFZF2RaxxGqIvZVKi9Jo" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Asus/WebstormProjects/graphql-clean-architecture&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\Asus\\WebstormProjects\\graphql-clean-architecture\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Asus\WebstormProjects\graphql-clean-architecture\src\domain" />
+      <recent name="C:\Users\Asus\WebstormProjects\graphql-clean-architecture\src\presentation\graphql" />
+      <recent name="C:\Users\Asus\WebstormProjects\graphql-clean-architecture\src\presentation\graphql\books\loaders" />
+      <recent name="C:\Users\Asus\WebstormProjects\graphql-clean-architecture\src\infra\database\postgres\repositories-impl\categories" />
+      <recent name="C:\Users\Asus\WebstormProjects\graphql-clean-architecture\src\infra\database\postgres\repositories-impl\books" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-WS-251.25410.117" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2f6cf0e8-1678-4be5-8b38-5af5a190f39b" name="Changes" comment="" />
+      <created>1774276595887</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774276595887</updated>
+      <workItem from="1774276597047" duration="1437000" />
+      <workItem from="1774356480359" duration="878000" />
+      <workItem from="1774357402838" duration="3784000" />
+      <workItem from="1774441113592" duration="6354000" />
+      <workItem from="1774527090721" duration="380000" />
+      <workItem from="1774527491311" duration="5128000" />
+      <workItem from="1774585521264" duration="5814000" />
+      <workItem from="1774610548231" duration="7630000" />
+      <workItem from="1774653526368" duration="3107000" />
+      <workItem from="1774697285064" duration="10523000" />
+      <workItem from="1774786034726" duration="5914000" />
+      <workItem from="1774793956439" duration="2797000" />
+      <workItem from="1774871302079" duration="6000" />
+      <workItem from="1774880785315" duration="6338000" />
+      <workItem from="1774958689202" duration="6274000" />
+      <workItem from="1775042041056" duration="6761000" />
+      <workItem from="1775130627851" duration="4111000" />
+      <workItem from="1775139411863" duration="732000" />
+      <workItem from="1775527901948" duration="2064000" />
+      <workItem from="1775531374712" duration="9183000" />
+      <workItem from="1775547384164" duration="4967000" />
+      <workItem from="1775564056582" duration="6382000" />
+      <workItem from="1775571394763" duration="1217000" />
+      <workItem from="1775647923527" duration="8347000" />
+      <workItem from="1775715576382" duration="8144000" />
+      <workItem from="1775735070367" duration="6404000" />
+      <workItem from="1775778988860" duration="2475000" />
+      <workItem from="1775781509117" duration="2314000" />
+      <workItem from="1775798296523" duration="1624000" />
+      <workItem from="1775803672094" duration="317000" />
+      <workItem from="1775804018109" duration="7000" />
+      <workItem from="1775804069590" duration="48000" />
+      <workItem from="1775804154352" duration="29000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/src/domain/repositories/user.repository.ts</url>
+          <line>10</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/src/application/usecases/auth/login.usecase.ts</url>
+          <line>43</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.apollographql.ijplugin.settings.ProjectSettingsState">
+    <option name="lspPassPathToSuperGraphYaml" value="false" />
+    <option name="telemetryInstanceId" value="4fd4a360-ae56-40c9-9ca3-b23eb74fad12" />
+  </component>
 </project>

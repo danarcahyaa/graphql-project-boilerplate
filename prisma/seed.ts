@@ -1,6 +1,4 @@
-// prisma/seed.ts
-import { PrismaClient } from '@prisma/client';
-const prisma = new PrismaClient();
+import prisma from "../src/infra/database/postgres/prisma.client";
 
 async function main() {
     // 1. Buat User (Author)

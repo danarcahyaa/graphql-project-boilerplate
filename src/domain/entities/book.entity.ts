@@ -6,3 +6,7 @@ export interface Book {
     authorId: string;
     totalPage: number;
 }
+
+export interface BookCategory extends Book {
+    categoryId: string;
+}

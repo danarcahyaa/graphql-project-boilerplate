@@ -1,0 +1,10 @@
+type Categories {
+    id: String!
+    name: String!
+    books: [Book]!
+}
+
+type Query {
+    categories: [Categories]!
+    category: Categories
+}

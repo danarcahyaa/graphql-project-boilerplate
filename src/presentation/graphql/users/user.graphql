@@ -1,0 +1,11 @@
+type User {
+  id: String!
+  name: String!
+  email: String!
+  books: [Book]!
+}
+
+
+type Query {
+  user(id: ID!): User
+}
