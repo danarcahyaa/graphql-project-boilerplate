@@ -1,0 +1,54 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id String @id @default(uuid())
+  name String
+  email String
+  password String
+  token String?
+  books Book[]
+
+  @@map("user")
+}
+
+model Book {
+  id String @id @default(uuid())
+  title String
+  body String
+  coverUrl String
+  totalPage Int
+  authorId String
+  author User @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  bookCategories BookCategories[]
+
+  @@map("book")
+}
+
+model BookCategories {
+  id String @id @default(uuid())
+  bookId String
+  categoryId String
+  books Book @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  categories Categories @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@map("book_categories")
+}
+
+model Categories {
+  id String @id @default(uuid())
+  name String
+  bookCategories BookCategories[]
+
+  @@map("categories")
+}
